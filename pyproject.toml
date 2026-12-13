@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "safari-long-context-auditor"
+version = "1.0.0"
+description = "Audit an entire repository for cross-file authorization bugs in one long-context SubQ Savant request."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+safari-auditor = "safari_auditor.cli:main"
+
+[tool.setuptools]
+packages = ["safari_auditor"]

@@ -1,0 +1,81 @@
+{
+  "target": "/home/hatch/workspace/contextmaxxing/safari-auditor/demo-target",
+  "files": [
+    {
+      "path": "app.py",
+      "lines": 109,
+      "est_tokens": 697
+    },
+    {
+      "path": "auth.py",
+      "lines": 45,
+      "est_tokens": 251
+    },
+    {
+      "path": "db.py",
+      "lines": 41,
+      "est_tokens": 358
+    },
+    {
+      "path": "requirements.txt",
+      "lines": 1,
+      "est_tokens": 2
+    },
+    {
+      "path": "services/__init__.py",
+      "lines": 1,
+      "est_tokens": 9
+    },
+    {
+      "path": "services/admin.py",
+      "lines": 15,
+      "est_tokens": 89
+    },
+    {
+      "path": "services/documents.py",
+      "lines": 11,
+      "est_tokens": 51
+    },
+    {
+      "path": "services/invoices.py",
+      "lines": 15,
+      "est_tokens": 63
+    },
+    {
+      "path": "services/orders.py",
+      "lines": 23,
+      "est_tokens": 126
+    },
+    {
+      "path": "services/profile.py",
+      "lines": 19,
+      "est_tokens": 91
+    },
+    {
+      "path": "services/reports.py",
+      "lines": 15,
+      "est_tokens": 118
+    }
+  ],
+  "skipped": [
+    {
+      "path": "README.md",
+      "reason": "extension not audited"
+    }
+  ],
+  "chunks": [
+    [
+      "app.py",
+      "auth.py",
+      "db.py",
+      "requirements.txt",
+      "services/__init__.py",
+      "services/admin.py",
+      "services/documents.py",
+      "services/invoices.py",
+      "services/orders.py",
+      "services/profile.py",
+      "services/reports.py"
+    ]
+  ]
+}
